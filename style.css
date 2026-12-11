@@ -252,3 +252,32 @@ a { color: inherit; }
     .hero-bottom { justify-content: center; }
     .benefit-item { gap: 16px; }
 }
+
+
+/* Service icons - BA brand blue */
+.service-card .service-icon {
+    display: block;
+    width: 39px;
+    height: 39px;
+    margin-bottom: 18px;
+    padding: 8px;
+
+    color: #168be0 !important;
+    stroke: #168be0 !important;
+    fill: none !important;
+
+    border: 1px solid #d8eafa;
+    border-radius: 8px;
+    background: #f0f7fe;
+}
+
+.service-card .service-icon * {
+    stroke: currentColor !important;
+    fill: none !important;
+}
+
+.service-card:hover .service-icon {
+    color: #0875c5 !important;
+    background: #e5f3ff;
+    border-color: #b8dcf8;
+}
